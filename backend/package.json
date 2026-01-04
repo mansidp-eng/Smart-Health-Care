@@ -1,0 +1,16 @@
+{
+  "name": "smart-health-backend",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "mongoose": "^8.0.0",
+    "multer": "^2.0.0",
+    "tesseract.js": "^5.0.4"
+  }
+}
